@@ -1,6 +1,6 @@
 {
-  "run_id": "20261128T201703Z-b3e1841b",
-  "generated_at_utc": "2026-11-28T20:17:03.987247+00:00",
+  "run_id": "20261129T012314Z-a65b17a7",
+  "generated_at_utc": "2026-11-29T01:23:14.393129+00:00",
   "run_type": "operational-latest",
   "project": "ETH-USD Signal",
   "model_version": "3.0",
@@ -8,22 +8,22 @@
   "market": "ETH-USD",
   "timezone": "UTC",
   "mode": "DAILY",
-  "candle_date": "2026-11-27",
+  "candle_date": "2026-11-28",
   "action": "VENDI",
-  "price_usd": 1660.84,
+  "price_usd": 1645.85,
   "price_eur": null,
   "status": "Attivo",
   "position_open": false,
   "breakout_operational_start": "2026-08-28",
   "risk_level": "MEDIO",
-  "rsi": 27.88859193065916,
-  "sma50": 2150.8498,
-  "sma200": 2106.2006,
-  "atr": 106.62928766488183,
-  "volume_eth": 149844.7575063,
-  "volume_avg20_eth": 172509.30400797102,
-  "previous_close": 1687.61,
-  "previous_sma50": 2167.0908,
+  "rsi": 27.142609658219357,
+  "sma50": 2134.0622,
+  "sma200": 2103.0577,
+  "atr": 102.51648140310455,
+  "volume_eth": 69925.41061744,
+  "volume_avg20_eth": 172592.336550876,
+  "previous_close": 1660.84,
+  "previous_sma50": 2150.8498,
   "condition_groups": {
     "buy": [
       {
@@ -40,7 +40,7 @@
       },
       {
         "label": "prezzo sopra quello di 7 giorni prima",
-        "passed": true
+        "passed": false
       },
       {
         "label": "volume ETH-USD sopra media 20 giorni",
@@ -66,7 +66,7 @@
       },
       {
         "label": "prezzo sopra quello di 7 giorni prima",
-        "passed": true
+        "passed": false
       },
       {
         "label": "volume ETH-USD almeno 20% sopra media 20 giorni",
