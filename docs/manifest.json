@@ -1,6 +1,6 @@
 {
-  "run_id": "20261205T030325Z-b0803191",
-  "generated_at_utc": "2026-12-05T03:03:25.830238+00:00",
+  "run_id": "20261205T114448Z-3aa081b2",
+  "generated_at_utc": "2026-12-05T11:44:48.783313+00:00",
   "run_type": "operational-latest",
   "project": "ETH-USD Signal",
   "model_version": "3.0",
@@ -91,7 +91,7 @@
     }
   },
   "provenance": {
-    "source_commit": "7020c896d16590ad5a2178c7e36ab22ea3eefb51",
+    "source_commit": "da61d37cd54ded2ed94388ae6704fbc2bd6060e6",
     "python": "3.13.0",
     "dependencies": {
       "numpy": "2.4.6",
@@ -115,17 +115,17 @@
     },
     "status.json": {
       "path": "status.json",
-      "sha256": "658904b8cbe886fbd404311ca68ebfb215aa3ba4f8421a45088e00a71a735642",
+      "sha256": "57e633d57faa1a0999fe57ef86b4b6741cced6389f4959ae91046063848f31e4",
       "bytes": 2358
     },
     "live-status.json": {
       "path": "live-status.json",
-      "sha256": "001fbbc650c99ebc20672401aa56b2e442bd16f6db77dfdd012ed09280c16510",
-      "bytes": 2297
+      "sha256": "0443bcc8f17a1db176f26c004c2c3c9836ae6fad7f034c38d467216a08fc8693",
+      "bytes": 2285
     },
     "chart-data.json": {
       "path": "chart-data.json",
-      "sha256": "aada1363c031005a88e352ed112f026a4dbe91ab948affc80e8eb319208013de",
+      "sha256": "ed2e7ff354faa5528dc20c82df69f2ce4b7b11dfa790925d4e495b41af6a4948",
       "bytes": 898650
     },
     "historical_signals.csv": {
@@ -140,7 +140,7 @@
     },
     "report.txt": {
       "path": "report.txt",
-      "sha256": "b7d138249d52598dadf7dcf22988457f0cf7d8431bed50f0a96e7ca8ed161896",
+      "sha256": "4fe81279016df38655dc29e8a6f5730f8d26e3ef96d8df6b0db71eca1f649337",
       "bytes": 908
     },
     "price_sma_signals.png": {
