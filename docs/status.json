@@ -1,6 +1,6 @@
 {
-  "run_id": "20261218T230854Z-bb069463",
-  "generated_at_utc": "2026-12-18T23:08:54.604886+00:00",
+  "run_id": "20261219T020135Z-79ed1da9",
+  "generated_at_utc": "2026-12-19T02:01:35.832714+00:00",
   "run_type": "operational-latest",
   "project": "ETH-USD Signal",
   "model_version": "3.0",
@@ -8,22 +8,22 @@
   "market": "ETH-USD",
   "timezone": "UTC",
   "mode": "DAILY",
-  "candle_date": "2026-12-17",
+  "candle_date": "2026-12-18",
   "action": "VENDI",
-  "price_usd": 1435.58,
+  "price_usd": 1514.88,
   "price_eur": null,
   "status": "Attivo",
   "position_open": false,
   "breakout_operational_start": "2026-08-28",
   "risk_level": "ALTO",
-  "rsi": 38.742541536694056,
-  "sma50": 1780.185,
-  "sma200": 2043.4421,
-  "atr": 104.43192994954734,
-  "volume_eth": 175557.85753263,
-  "volume_avg20_eth": 199694.2943219715,
-  "previous_close": 1358.7,
-  "previous_sma50": 1798.6112,
+  "rsi": 46.44648912161207,
+  "sma50": 1765.5158000000001,
+  "sma200": 2040.9965,
+  "atr": 105.94750638172255,
+  "volume_eth": 164790.93284816,
+  "volume_avg20_eth": 204437.5704335075,
+  "previous_close": 1435.58,
+  "previous_sma50": 1780.185,
   "condition_groups": {
     "buy": [
       {
@@ -36,11 +36,11 @@
       },
       {
         "label": "RSI tra 40 e 65 per i nuovi ingressi",
-        "passed": false
+        "passed": true
       },
       {
         "label": "prezzo sopra quello di 7 giorni prima",
-        "passed": false
+        "passed": true
       },
       {
         "label": "volume ETH-USD sopra media 20 giorni",
@@ -62,11 +62,11 @@
       },
       {
         "label": "RSI tra 40 e 65",
-        "passed": false
+        "passed": true
       },
       {
         "label": "prezzo sopra quello di 7 giorni prima",
-        "passed": false
+        "passed": true
       },
       {
         "label": "volume ETH-USD almeno 20% sopra media 20 giorni",
@@ -74,7 +74,7 @@
       },
       {
         "label": "Close sopra i 5 Close precedenti",
-        "passed": false
+        "passed": true
       },
       {
         "label": "guardrail superato: non insieme SMA200 slope20 > 0% e gap SMA50/SMA200 < -15%",
