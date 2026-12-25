@@ -1,6 +1,6 @@
 {
-  "run_id": "20261224T204704Z-aaf1b4fc",
-  "generated_at_utc": "2026-12-24T20:47:04.729374+00:00",
+  "run_id": "20261225T005245Z-630dffd3",
+  "generated_at_utc": "2026-12-25T00:52:45.879970+00:00",
   "run_type": "operational-latest",
   "project": "ETH-USD Signal",
   "model_version": "3.0",
@@ -9,16 +9,16 @@
   "timezone": "UTC",
   "mode": "LIVE PREVIEW",
   "action": "VENDI",
-  "price_usd": 1541.47,
-  "price_eur": 1440.73,
-  "volume_24h_eth": 200170.94298517,
+  "price_usd": 1561.05,
+  "price_eur": 1459.36,
+  "volume_24h_eth": 185458.20414027,
   "status": "Attivo",
   "position_open": false,
   "breakout_operational_start": "2026-08-28",
-  "rsi": 49.40004553955107,
-  "sma50": 1675.3214,
-  "sma200": 2035.60565,
-  "atr": 94.23308734706308,
+  "rsi": 51.044836019642695,
+  "sma50": 1662.2205999999999,
+  "sma200": 2035.05405,
+  "atr": 91.94082600594632,
   "risk_level": "ALTO",
   "condition_groups": {
     "buy": [
@@ -70,7 +70,7 @@
       },
       {
         "label": "Close live sopra i 5 Close precedenti",
-        "passed": false
+        "passed": true
       },
       {
         "label": "guardrail superato: non insieme SMA200 slope20 > 0% e gap SMA50/SMA200 < -15%",
