@@ -1,6 +1,6 @@
 {
-  "run_id": "20261226T044044Z-5240ea4c",
-  "generated_at_utc": "2026-12-26T04:40:44.181553+00:00",
+  "run_id": "20261226T111623Z-f500ae8d",
+  "generated_at_utc": "2026-12-26T11:16:23.440667+00:00",
   "run_type": "operational-latest",
   "project": "ETH-USD Signal",
   "model_version": "3.0",
@@ -9,16 +9,16 @@
   "timezone": "UTC",
   "mode": "LIVE PREVIEW",
   "action": "VENDI",
-  "price_usd": 1555.3,
-  "price_eur": 1454.23,
-  "volume_24h_eth": 91916.17101872,
+  "price_usd": 1574.06,
+  "price_eur": 1472.14,
+  "volume_24h_eth": 73342.86187745,
   "status": "Attivo",
   "position_open": false,
   "breakout_operational_start": "2026-08-28",
-  "rsi": 50.27781307547759,
-  "sma50": 1649.1594,
-  "sma200": 2034.77335,
-  "atr": 92.40357312797057,
+  "rsi": 51.96025478349673,
+  "sma50": 1649.5346000000002,
+  "sma200": 2034.86715,
+  "atr": 91.06357312797057,
   "risk_level": "ALTO",
   "condition_groups": {
     "buy": [
@@ -36,7 +36,7 @@
       },
       {
         "label": "prezzo live sopra quello di 7 giorni prima",
-        "passed": false
+        "passed": true
       },
       {
         "label": "volume ETH-USD live sopra media 20 giorni",
@@ -62,7 +62,7 @@
       },
       {
         "label": "prezzo live sopra quello di 7 giorni prima",
-        "passed": false
+        "passed": true
       },
       {
         "label": "volume ETH-USD live almeno 20% sopra media 20 giorni",
