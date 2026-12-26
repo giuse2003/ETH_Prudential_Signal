@@ -1,6 +1,6 @@
 {
-  "run_id": "20261225T235444Z-d62791c5",
-  "generated_at_utc": "2026-12-25T23:54:44.746027+00:00",
+  "run_id": "20261226T044044Z-5240ea4c",
+  "generated_at_utc": "2026-12-26T04:40:44.181553+00:00",
   "run_type": "operational-latest",
   "project": "ETH-USD Signal",
   "model_version": "3.0",
@@ -8,22 +8,22 @@
   "market": "ETH-USD",
   "timezone": "UTC",
   "mode": "DAILY",
-  "candle_date": "2026-12-24",
+  "candle_date": "2026-12-25",
   "action": "VENDI",
-  "price_usd": 1559.99,
+  "price_usd": 1588.06,
   "price_eur": null,
   "status": "Attivo",
   "position_open": false,
   "breakout_operational_start": "2026-08-28",
   "risk_level": "ALTO",
-  "rsi": 50.952269822296365,
-  "sma50": 1675.6917999999998,
-  "sma200": 2035.6982500000001,
-  "atr": 98.9316587756345,
-  "volume_eth": 187074.20892693,
-  "volume_avg20_eth": 172404.65156662202,
-  "previous_close": 1524.34,
-  "previous_sma50": 1692.9373999999998,
+  "rsi": 53.29105595496203,
+  "sma50": 1662.7608000000002,
+  "sma200": 2035.1891,
+  "atr": 96.99154029166061,
+  "volume_eth": 89178.32934346,
+  "volume_avg20_eth": 148535.876017126,
+  "previous_close": 1559.99,
+  "previous_sma50": 1675.6917999999998,
   "condition_groups": {
     "buy": [
       {
@@ -44,7 +44,7 @@
       },
       {
         "label": "volume ETH-USD sopra media 20 giorni",
-        "passed": true
+        "passed": false
       }
     ],
     "buy_breakout": [
@@ -74,7 +74,7 @@
       },
       {
         "label": "Close sopra i 5 Close precedenti",
-        "passed": false
+        "passed": true
       },
       {
         "label": "guardrail superato: non insieme SMA200 slope20 > 0% e gap SMA50/SMA200 < -15%",
