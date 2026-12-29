@@ -7,8 +7,8 @@ Posizione operativa: FUORI
 Secondo ingresso breakout operativo dalle candele chiuse del 2026-08-28
 Rischio informativo: ALTO
 Close ETH-USD: 1572.88 USD
-Spot ETH-USD: 1536.58 USD
-Spot ETH-EUR: 1445.23 EUR
+Spot ETH-USD: 1536.37 USD
+Spot ETH-EUR: 1446.48 EUR
 SMA50: 1625.39
 SMA200: 2034.18
 RSI14: 51.78
