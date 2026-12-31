@@ -1,27 +1,27 @@
 ETH-USD SIGNAL
-Candela DAILY: 2026-12-29 UTC
+Candela DAILY: 2026-12-30 UTC
 Fonte: Coinbase Advanced Trade - ETH-USD
 
-Azione: VENDI
+Azione: MANTIENI STATO ATTUALE
 Posizione operativa: FUORI
 Secondo ingresso breakout operativo dalle candele chiuse del 2026-08-28
 Rischio informativo: ALTO
-Close ETH-USD: 1535.93 USD
-Spot ETH-USD: 1583.53 USD
-Spot ETH-EUR: 1494.96 EUR
-SMA50: 1613.47
-SMA200: 2033.53
-RSI14: 47.85
-ATR14: 86.17
+Close ETH-USD: 1594.43 USD
+Spot ETH-USD: 1641.94 USD
+Spot ETH-EUR: 1549.60 EUR
+SMA50: 1604.34
+SMA200: 2033.10
+RSI14: 53.82
+ATR14: 84.96
 
-BACKTEST 2016-12-08 - 2026-12-29
+BACKTEST 2016-12-08 - 2026-12-30
 Esecuzione: azione a chiusura t applicata al rendimento t+1
 Commissione: 0.6% per lato inclusa
 Spread, slippage, imposte e rendimento della liquidita: non inclusi
 
 ETH-USD Signal
 - Rendimento totale: 235178.44%
-- Rendimento annualizzato: 116.30%
+- Rendimento annualizzato: 116.25%
 - Drawdown massimo: -39.05%
 - Operazioni completate: 33
 - Operazioni vincenti: 60.6%
@@ -29,7 +29,7 @@ ETH-USD Signal
 - Profit factor: 18.111
 
 Buy & Hold ETH-USD
-- Rendimento totale: 18406.76%
-- Rendimento annualizzato: 68.00%
+- Rendimento totale: 19111.64%
+- Rendimento annualizzato: 68.60%
 - Drawdown massimo: -94.01%
-- Sharpe Ratio: 1.023
+- Sharpe Ratio: 1.027
