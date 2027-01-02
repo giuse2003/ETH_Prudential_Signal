@@ -1,6 +1,6 @@
 {
-  "run_id": "20270102T021609Z-dae4adaa",
-  "generated_at_utc": "2027-01-02T02:16:09.679165+00:00",
+  "run_id": "20270102T091812Z-5fccc769",
+  "generated_at_utc": "2027-01-02T09:18:12.279229+00:00",
   "run_type": "operational-latest",
   "project": "ETH-USD Signal",
   "model_version": "3.0",
@@ -8,17 +8,17 @@
   "market": "ETH-USD",
   "timezone": "UTC",
   "mode": "LIVE PREVIEW",
-  "action": "MANTIENI STATO ATTUALE",
-  "price_usd": 1546.68,
-  "price_eur": 1468.69,
-  "volume_24h_eth": 98059.05014009,
+  "action": "VENDI",
+  "price_usd": 1525.46,
+  "price_eur": 1448.14,
+  "volume_24h_eth": 92841.26584919,
   "status": "Attivo",
   "position_open": false,
   "breakout_operational_start": "2026-08-28",
-  "rsi": 48.54325639033924,
-  "sma50": 1578.1998,
-  "sma200": 2030.00945,
-  "atr": 79.09120333200714,
+  "rsi": 46.39792751222599,
+  "sma50": 1577.7754,
+  "sma200": 2029.9033500000003,
+  "atr": 80.60691761772142,
   "risk_level": "ALTO",
   "condition_groups": {
     "buy": [
@@ -80,7 +80,7 @@
     "sell": [
       {
         "label": "prezzo live oltre il 2% sotto SMA50",
-        "passed": false
+        "passed": true
       },
       {
         "label": "trailing stop 8% confermato da momentum 7g >= -15% e volume >= +20%",
